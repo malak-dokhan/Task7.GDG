@@ -1,0 +1,35 @@
+h1{
+    color: red;
+}
+p{
+    color: blue;
+}
+.box{
+    background-color: gray;
+    padding: 10px;
+    margin: 10px 0;
+}
+#main{
+    color: green;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.item{
+    background-color: lightblue;
+    padding: 8px;
+    margin: 5px 0;
+}
+#unique{
+    background-color: orange;
+    padding: 8px;
+    margin: 5px 0;
+}
+.hex{
+    color: #ff00ff;
+}
+.rgb{
+    color: rgb(255, 165, 0);
+}
+.rgba{
+    color: rgba(255, 0, 0, 0.5);
+}
